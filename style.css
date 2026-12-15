@@ -1,0 +1,12 @@
+:root { color-scheme:light; font: 18px/1.6 -apple-system,BlinkMacSystemFont,system-ui,sans-serif; color:#201e19; background:#faf4ed }
+body { max-width:39rem; margin:auto; padding:clamp(22px,6vw,70px) 22px }
+header,footer { display:flex; gap:12px; align-items:center; flex-wrap:wrap }
+header { font-size:1.5rem; font-weight:750; letter-spacing:-.04em }
+header img { border-radius:24%; width:50px }
+main { margin:2rem 0; padding:clamp(22px,5vw,48px); background:#fffdf8; border:1px solid #e6dfd4; border-radius:28px }
+h1 { margin:0; font-size:clamp(2rem,6vw,3rem); letter-spacing:-.045em; line-height:1.07; color:#204932 }
+h2 { margin:1.65rem 0 .35rem; font-size:1.2rem; line-height:1.23; letter-spacing:-.02em }
+p { margin:.55rem 0 }
+a { color:#245336; text-underline-offset:.15em; overflow-wrap:anywhere }
+footer { justify-content:space-between; font-size:.9rem }
+aside { padding:12px; background:#f8e4cf; border-radius:10px; font-size:.85rem; margin-bottom:18px }
